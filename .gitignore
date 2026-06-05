@@ -24,3 +24,8 @@ Tests/Artifacts
 Tests/Samples/Private/*.json
 Tests/Samples/Private/**/*.json
 Tests/__Snapshots__/**/*Private*
+
+# Develocity iOS test import
+.gradle/
+test-results/
+*.xcresult
